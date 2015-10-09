@@ -1,6 +1,7 @@
 ## Readable Materials
 * [A Native Client for the Hadoop Distributed Filesystem] (http://events.linuxfoundation.org/sites/events/files/slides/2014.11_Budapest_ApacheCon_HDFS_native_client_presentation.pdf)
 * [How Improved Short-Circuit Local Reads Bring Better Performance and Security to Hadoop] (http://blog.cloudera.com/blog/2013/08/how-improved-short-circuit-local-reads-bring-better-performance-and-security-to-hadoop/)
+* [New in CDH 5.1: HDFS Read Caching] (http://blog.cloudera.com/blog/2014/08/new-in-cdh-5-1-hdfs-read-caching/)
 
 ## Related Projects
 * [libhdfs3 - Github] (https://github.com/PivotalRD/libhdfs3)
