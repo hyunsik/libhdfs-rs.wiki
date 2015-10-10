@@ -1,0 +1,1 @@
+* [Rust-protobuf bug #135] (https://github.com/stepancheg/rust-protobuf/issues/135)
