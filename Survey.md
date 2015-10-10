@@ -10,6 +10,7 @@
 * [Pure native hadoop client] (https://issues.apache.org/jira/browse/HADOOP-10388)
 * [Gohadoop] (https://github.com/hortonworks/gohadoop)
 * [libhadoopclient] (https://github.com/decster/libhadoopclient)
+
 ## Related HDFS issues
 * [HDFS-10388: Pure native hadoop client] (https://issues.apache.org/jira/browse/HADOOP-10388)
 * [HDFS-6994: libhdfs3 - A native C/C++ HDFS client] (https://issues.apache.org/jira/browse/HDFS-6994)
