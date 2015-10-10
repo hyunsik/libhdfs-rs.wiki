@@ -11,7 +11,8 @@
 * [Gohadoop] (https://github.com/hortonworks/gohadoop)
 
 ## Related HDFS issues
-* [libhdfs3 - A native C/C++ HDFS client] (https://issues.apache.org/jira/browse/HDFS-6994)
+* [HDFS-10388: Pure native hadoop client] (https://issues.apache.org/jira/browse/HADOOP-10388)
+* [HDFS-6994: libhdfs3 - A native C/C++ HDFS client] (https://issues.apache.org/jira/browse/HDFS-6994)
 * [HDFS-347: DFS read performance suboptimal when client co-located on nodes with data] (https://issues.apache.org/jira/browse/HDFS-347)
 * [HDFS-2246: Shortcut a local client reads to a Datanodes files directly] (https://issues.apache.org/jira/browse/HDFS-2246)
 * [HDFS-4949: Centralized cache management in HDFS] (https://issues.apache.org/jira/browse/HDFS-4949)
