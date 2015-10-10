@@ -8,6 +8,7 @@
 * [A native go client for HDFS] (https://github.com/colinmarc/hdfs)
 * [A pure python HDFS client] (https://github.com/spotify/snakebite)
 * [Pure native hadoop client] (https://issues.apache.org/jira/browse/HADOOP-10388)
+* [Gohadoop] (https://github.com/hortonworks/gohadoop)
 
 ## Related HDFS issues
 * [libhdfs3 - A native C/C++ HDFS client] (https://issues.apache.org/jira/browse/HDFS-6994)
